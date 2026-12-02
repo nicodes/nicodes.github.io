@@ -1,5 +1,5 @@
-<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 2fb494f0424c378d5d6de80dd43e516a4aedea8e80afa012faa6836dab8be399 -->
+<!-- Generated from private documentation source. Do not edit directly. Source SHA256: 59420c021e1a1443d0a512bd1391084fe89cb4945516b606e58c00335bfea102 -->
 
-# nicodes.github.io
+# Nicodes
 
-Project documentation is maintained in the private docs repository.
+Portfolio and consulting website. [Visit ni.codes](https://www.ni.codes/).
