@@ -1,0 +1,330 @@
+{
+	"version": "1",
+	"manifestHash": "96b1bo",
+	"options": {
+		"target": "client",
+		"buildMode": "production",
+		"entryStrategy": {
+			"type": "smart"
+		}
+	},
+	"core": "q-DxXVFb4z.js",
+	"preloader": "q-mZ7TmEoT.js",
+	"bundleGraphAsset": "assets/GssXKSU9-bundle-graph.json",
+	"injections": [],
+	"mapping": {
+		"s_832WP50fgs0": "q-xByLBXxI.js",
+		"s_O2FybV6BHVw": "q-DB-uCBCR.js",
+		"s_bkZAccFcg4I": "q-DB-uCBCR.js",
+		"s_kzV0JrHT0Rw": "q-xByLBXxI.js",
+		"s_uubQAjUhZPw": "q-xByLBXxI.js",
+		"s_4YP9mxEX3tY": "q-DB-uCBCR.js",
+		"s_BaB2x4yHFdM": "q-xByLBXxI.js",
+		"s_nIG1C700Tpw": "q-DtNwIXfa.js",
+		"s_PDQ4tB9PFew": "q-xByLBXxI.js",
+		"s_4DqOkzwwXJs": "q-DB-uCBCR.js",
+		"s_L7Vb4pM1KaY": "q-DB-uCBCR.js"
+	},
+	"bundles": {
+		"q-CBIS6Q5c.js": {
+			"size": 94,
+			"total": 94,
+			"interactivity": 0
+		},
+		"q-D04JdIbw.js": {
+			"size": 171,
+			"total": 47562,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"dynamicImports": [
+				"q-DtNwIXfa.js"
+			],
+			"origins": [
+				"../../../../../github-pages-source-nicodes/node_modules/@qwikdev/astro/src/root.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-DB-uCBCR.js": {
+			"size": 2368,
+			"total": 49759,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"origins": [
+				"src/components/ContactMenu.tsx_ContactMenu_component_4YP9mxEX3tY.js",
+				"src/components/ContactMenu.tsx_ContactMenu_component_div_button_onClick_bkZAccFcg4I.js",
+				"src/components/ContactMenu.tsx_ContactMenu_component_div_div_a_onClick_O2FybV6BHVw.js",
+				"src/components/ContactMenu.tsx_ContactMenu_component_useOnDocument_1_L7Vb4pM1KaY.js",
+				"src/components/ContactMenu.tsx_ContactMenu_component_useOnDocument_4DqOkzwwXJs.js"
+			],
+			"symbols": [
+				"s_4DqOkzwwXJs",
+				"s_4YP9mxEX3tY",
+				"s_bkZAccFcg4I",
+				"s_L7Vb4pM1KaY",
+				"s_O2FybV6BHVw"
+			],
+			"interactivity": 5
+		},
+		"q-DlnehbMC.js": {
+			"size": 188,
+			"total": 47579,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"dynamicImports": [
+				"q-DB-uCBCR.js"
+			],
+			"origins": [
+				"src/components/ContactMenu.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-DtNwIXfa.js": {
+			"size": 129,
+			"total": 47520,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"origins": [
+				"../../../../../github-pages-source-nicodes/node_modules/@qwikdev/astro/src/root.tsx_root_component_nIG1C700Tpw.js"
+			],
+			"symbols": [
+				"s_nIG1C700Tpw"
+			],
+			"interactivity": 2
+		},
+		"q-DxXVFb4z.js": {
+			"size": 47391,
+			"total": 47391,
+			"origins": [
+				"../../../../../github-pages-source-nicodes/node_modules/@builder.io/qwik/dist/core.min.mjs"
+			],
+			"interactivity": 0
+		},
+		"q-mZ7TmEoT.js": {
+			"size": 3818,
+			"total": 3818,
+			"origins": [
+				"../../../../../github-pages-source-nicodes/node_modules/@builder.io/qwik/dist/preloader.mjs",
+				"@builder.io/qwik/build"
+			],
+			"interactivity": 0
+		},
+		"q-naDMFAHy.js": {
+			"size": 3100,
+			"total": 3100,
+			"origins": [
+				"../../../../../github-pages-source-nicodes/node_modules/@builder.io/qwik/dist/qwikloader.js"
+			],
+			"interactivity": 0
+		},
+		"q-sRxbLWh6.js": {
+			"size": 182,
+			"total": 47573,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"dynamicImports": [
+				"q-xByLBXxI.js"
+			],
+			"origins": [
+				"src/components/MobileMenu.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-xByLBXxI.js": {
+			"size": 3269,
+			"total": 50660,
+			"imports": [
+				"q-DxXVFb4z.js"
+			],
+			"origins": [
+				"src/components/MobileMenu.tsx_MobileMenu_component_BaB2x4yHFdM.js",
+				"src/components/MobileMenu.tsx_MobileMenu_component_div_button_onClick_uubQAjUhZPw.js",
+				"src/components/MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick_1_832WP50fgs0.js",
+				"src/components/MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick_kzV0JrHT0Rw.js",
+				"src/components/MobileMenu.tsx_MobileMenu_component_useStyles_PDQ4tB9PFew.js"
+			],
+			"symbols": [
+				"s_832WP50fgs0",
+				"s_BaB2x4yHFdM",
+				"s_kzV0JrHT0Rw",
+				"s_PDQ4tB9PFew",
+				"s_uubQAjUhZPw"
+			],
+			"interactivity": 5
+		}
+	},
+	"assets": {
+		"assets/GssXKSU9-bundle-graph.json": {
+			"name": "bundle-graph.json",
+			"size": 52
+		}
+	},
+	"symbols": {
+		"s_832WP50fgs0": {
+			"displayName": "MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick_1",
+			"hash": "832WP50fgs0",
+			"ctxKind": "eventHandler",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick_1_832WP50fgs0",
+			"parent": "s_BaB2x4yHFdM",
+			"origin": "components/MobileMenu.tsx",
+			"loc": [
+				3040,
+				3066
+			]
+		},
+		"s_O2FybV6BHVw": {
+			"displayName": "ContactMenu.tsx_ContactMenu_component_div_div_a_onClick",
+			"hash": "O2FybV6BHVw",
+			"ctxKind": "eventHandler",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "ContactMenu.tsx_ContactMenu_component_div_div_a_onClick_O2FybV6BHVw",
+			"parent": "s_4YP9mxEX3tY",
+			"origin": "components/ContactMenu.tsx",
+			"loc": [
+				1943,
+				1969
+			]
+		},
+		"s_bkZAccFcg4I": {
+			"displayName": "ContactMenu.tsx_ContactMenu_component_div_button_onClick",
+			"hash": "bkZAccFcg4I",
+			"ctxKind": "eventHandler",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "ContactMenu.tsx_ContactMenu_component_div_button_onClick_bkZAccFcg4I",
+			"parent": "s_4YP9mxEX3tY",
+			"origin": "components/ContactMenu.tsx",
+			"loc": [
+				1016,
+				1048
+			]
+		},
+		"s_kzV0JrHT0Rw": {
+			"displayName": "MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick",
+			"hash": "kzV0JrHT0Rw",
+			"ctxKind": "eventHandler",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "MobileMenu.tsx_MobileMenu_component_div_div_nav_a_onClick_kzV0JrHT0Rw",
+			"parent": "s_BaB2x4yHFdM",
+			"origin": "components/MobileMenu.tsx",
+			"loc": [
+				2400,
+				2426
+			]
+		},
+		"s_uubQAjUhZPw": {
+			"displayName": "MobileMenu.tsx_MobileMenu_component_div_button_onClick",
+			"hash": "uubQAjUhZPw",
+			"ctxKind": "eventHandler",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "MobileMenu.tsx_MobileMenu_component_div_button_onClick_uubQAjUhZPw",
+			"parent": "s_BaB2x4yHFdM",
+			"origin": "components/MobileMenu.tsx",
+			"loc": [
+				1107,
+				1139
+			]
+		},
+		"s_4YP9mxEX3tY": {
+			"displayName": "ContactMenu.tsx_ContactMenu_component",
+			"hash": "4YP9mxEX3tY",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "ContactMenu.tsx_ContactMenu_component_4YP9mxEX3tY",
+			"parent": null,
+			"origin": "components/ContactMenu.tsx",
+			"loc": [
+				413,
+				2303
+			]
+		},
+		"s_BaB2x4yHFdM": {
+			"displayName": "MobileMenu.tsx_MobileMenu_component",
+			"hash": "BaB2x4yHFdM",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "MobileMenu.tsx_MobileMenu_component_BaB2x4yHFdM",
+			"parent": null,
+			"origin": "components/MobileMenu.tsx",
+			"loc": [
+				516,
+				3373
+			]
+		},
+		"s_nIG1C700Tpw": {
+			"displayName": "root.tsx_root_component",
+			"hash": "nIG1C700Tpw",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "root.tsx_root_component_nIG1C700Tpw",
+			"parent": null,
+			"origin": "../../../../../../github-pages-source-nicodes/node_modules/@qwikdev/astro/src/root.tsx",
+			"loc": [
+				81,
+				136
+			]
+		},
+		"s_PDQ4tB9PFew": {
+			"displayName": "MobileMenu.tsx_MobileMenu_component_useStyles",
+			"hash": "PDQ4tB9PFew",
+			"ctxKind": "function",
+			"ctxName": "useStyles$",
+			"captures": false,
+			"canonicalFilename": "MobileMenu.tsx_MobileMenu_component_useStyles_PDQ4tB9PFew",
+			"parent": "s_BaB2x4yHFdM",
+			"origin": "components/MobileMenu.tsx",
+			"loc": [
+				589,
+				878
+			]
+		},
+		"s_4DqOkzwwXJs": {
+			"displayName": "ContactMenu.tsx_ContactMenu_component_useOnDocument",
+			"hash": "4DqOkzwwXJs",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "ContactMenu.tsx_ContactMenu_component_useOnDocument_4DqOkzwwXJs",
+			"parent": "s_4YP9mxEX3tY",
+			"origin": "components/ContactMenu.tsx",
+			"loc": [
+				541,
+				698
+			]
+		},
+		"s_L7Vb4pM1KaY": {
+			"displayName": "ContactMenu.tsx_ContactMenu_component_useOnDocument_1",
+			"hash": "L7Vb4pM1KaY",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "ContactMenu.tsx_ContactMenu_component_useOnDocument_1_L7Vb4pM1KaY",
+			"parent": "s_4YP9mxEX3tY",
+			"origin": "components/ContactMenu.tsx",
+			"loc": [
+				745,
+				832
+			]
+		}
+	},
+	"qwikLoader": "q-naDMFAHy.js",
+	"platform": {
+		"vite": "",
+		"rollup": "4.60.1",
+		"env": "node",
+		"os": "linux",
+		"node": "24.18.1"
+	}
+}
